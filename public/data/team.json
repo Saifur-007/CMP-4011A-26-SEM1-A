@@ -1,0 +1,64 @@
+{
+  "title": "Meet the Team | Nearleaf",
+  "hero": {
+    "title": "Meet the people behind Nearleaf.",
+    "text": "We're the students behind this project. Here's how we shared the work, what each person took responsibility for and what we contributed to the finished website.",
+    "action": {
+      "label": "Meet our team",
+      "href": "#our-team"
+    },
+    "image": {
+      "src": "assets/images/team-hero.png",
+      "alt": "Wind turbines along a hillside",
+      "mobile": "assets/images/team-hero-mobile.png"
+    }
+  },
+  "intro": {
+    "label": "About the project",
+    "lead": "Nearleaf is a student project responding to a Sustainability Advisory Committee brief. Our aim is to make three UN goals easier to understand and connect with local life.",
+    "text": "This is an educational prototype, not an official council or UN website."
+  },
+  "members": {
+    "label": "Teams",
+    "title": "Our team",
+    "text": "Different roles. A shared effort.",
+    "profiles": [
+      {
+        "name": "Saifur Rahman Alamin",
+        "role": "Design & Development Lead",
+        "description": "Explain the design decisions, page structure and responsive layouts.",
+        "image": {
+          "src": "assets/images/profile-saifur.png",
+          "alt": ""
+        }
+      },
+      {
+        "name": "Tyler Tombs",
+        "role": "Planning & Presentation Coordinator",
+        "description": "Organise the presentation, requirements, references and team records.",
+        "image": {
+          "src": "assets/images/profile-tyler.png",
+          "alt": ""
+        }
+      },
+      {
+        "name": "Abdulqudus Azeez",
+        "role": "Prototype Review & Testing",
+        "description": "Review the designs and proposed navigation, then document issues and feedback. Test working features when available.",
+        "image": {
+          "src": "assets/images/profile-abdulqudus.png",
+          "alt": ""
+        }
+      },
+      {
+        "name": "Abdurrahman Abubakar",
+        "role": "Content & Usability Reviewer",
+        "description": "Check whether the three goals, wording and page structure are understandable. Record specific suggestions.",
+        "image": {
+          "src": "assets/images/profile-abdurrahman.png",
+          "alt": ""
+        }
+      }
+    ]
+  }
+}

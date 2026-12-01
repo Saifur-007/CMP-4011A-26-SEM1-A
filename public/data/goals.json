@@ -1,0 +1,178 @@
+{
+  "title": "Our Goals | Nearleaf",
+  "hero": {
+    "title": "Global goals, local possibilities.",
+    "text": "A closer look at clean energy, climate action and life on land, with ideas to help communities understand the issues and consider their next steps.",
+    "image": {
+      "src": "assets/images/goals-hero.png",
+      "alt": "People working among rows of crops on a hillside"
+    },
+    "primary": {
+      "label": "Explore Goals",
+      "href": "#our-goals"
+    },
+    "secondary": {
+      "label": "Read the blog",
+      "href": "blog.html"
+    }
+  },
+  "intro": {
+    "label": "A shared direction",
+    "lead": "The United Nations Sustainable Development Goals set out a shared ambition for people and the planet.",
+    "text": "We focus on three connected goals and the choices they can help communities explore.",
+    "source": {
+      "label": "Source: UN 2030 Agenda",
+      "href": "https://sdgs.un.org/2030agenda"
+    },
+    "stats": [
+      {
+        "number": "17",
+        "label": "Global goals"
+      },
+      {
+        "number": "3",
+        "label": "Goals in focus"
+      },
+      {
+        "number": "1",
+        "label": "Shared future"
+      },
+      {
+        "number": "2030",
+        "label": "Global agenda"
+      }
+    ]
+  },
+  "issueLabel": "The issue",
+  "localLabel": "Why it matters locally",
+  "actionsLabel": "Possible local actions",
+  "items": [
+    {
+      "id": "goal-7",
+      "label": "Goal 7",
+      "title": "Affordable and Clean Energy",
+      "text": "Everyone should be able to access reliable energy at a price they can afford. Goal 7 also calls for more renewable energy and less energy waste.",
+      "source": {
+        "label": "UN Goal 7",
+        "href": "https://sdgs.un.org/goals/goal7"
+      },
+      "readMore": "Read about Goal 7 at the UN",
+      "issue": {
+        "image": {
+          "src": "assets/images/goal-energy-issue.png",
+          "alt": "Terraced brick houses along a street"
+        },
+        "text": "Unequal access to modern energy and inefficient buildings can put pressure on household budgets and public services.",
+        "sources": [
+          {
+            "label": "UN energy overview",
+            "href": "https://www.un.org/en/node/208820"
+          },
+          {
+            "label": "IEA: Buildings",
+            "href": "https://www.iea.org/energy-system/buildings"
+          }
+        ]
+      },
+      "local": {
+        "image": {
+          "src": "assets/images/goal-energy-local.png",
+          "alt": "A home with solar panels on its roof"
+        },
+        "text": "Homes, schools and community buildings all need energy. Local decisions can consider both cleaner supplies and practical ways to reduce demand."
+      },
+      "actions": [
+        "Review energy use in public buildings and prioritise suitable improvements.",
+        "Explore suitable rooftops for solar power, including costs and local benefits.",
+        "Help residents find trusted advice on energy efficiency and available support."
+      ],
+      "tags": [
+        "Energy access",
+        "Renewable",
+        "Efficiency"
+      ]
+    },
+    {
+      "id": "goal-13",
+      "label": "Goal 13",
+      "title": "Climate Action",
+      "text": "Goal 13 calls for action on climate change and its impacts. This means cutting emissions, preparing for changing conditions and helping people understand the risks.",
+      "source": {
+        "label": "UN Goal 13",
+        "href": "https://sdgs.un.org/goals/goal13"
+      },
+      "readMore": "Read about Goal 13 at the UN",
+      "issue": {
+        "image": {
+          "src": "assets/images/goal-climate-issue.png",
+          "alt": "A flooded street beside homes"
+        },
+        "text": "Climate-related heat, flooding and other hazards can disrupt homes, livelihoods and essential services. Preparation needs to consider people with fewer resources to cope.",
+        "sources": [
+          {
+            "label": "UN: Early Warnings for All",
+            "href": "https://www.un.org/en/climatechange/early-warnings-for-all"
+          }
+        ]
+      },
+      "local": {
+        "image": {
+          "src": "assets/images/goal-climate-local.png",
+          "alt": "A planted area and footpath beside homes"
+        },
+        "text": "Local planning can bring climate risks into decisions about buildings, streets and public spaces, while making information easier for residents to use."
+      },
+      "actions": [
+        "Identify local climate risks and plan with the communities most affected.",
+        "Consider shade, green space and flood resilience in public-space improvements.",
+        "Set clear emissions-reduction priorities and report progress openly."
+      ],
+      "tags": [
+        "Lower emissions",
+        "Resilience",
+        "Climate learning"
+      ]
+    },
+    {
+      "id": "goal-15",
+      "label": "Goal 15",
+      "title": "Life on Land",
+      "text": "Goal 15 focuses on protecting and restoring land-based ecosystems, caring for forests and tackling biodiversity loss. Biodiversity means the variety of living things.",
+      "source": {
+        "label": "UN Goal 15",
+        "href": "https://sdgs.un.org/goals/goal15"
+      },
+      "readMore": "Read about Goal 15 at the UN",
+      "issue": {
+        "image": {
+          "src": "assets/images/goal-land-issue.png",
+          "alt": "Bare ground and felled wood in a woodland clearing"
+        },
+        "text": "Habitat loss and land degradation put wildlife under pressure. Protecting nature means caring for existing habitats as well as restoring damaged places.",
+        "sources": [
+          {
+            "label": "UN Goal 15",
+            "href": "https://sdgs.un.org/goals/goal15"
+          }
+        ]
+      },
+      "local": {
+        "image": {
+          "src": "assets/images/goal-land-local.png",
+          "alt": "Volunteers planting among trees in a green space"
+        },
+        "text": "Parks, gardens, hedgerows and woodland are part of the local picture. Decisions about land can help protect these places and connect habitats."
+      },
+      "actions": [
+        "Identify valuable habitats and consider their protection in planning decisions.",
+        "Support locally appropriate planting and long-term habitat care.",
+        "Work with residents and land managers to connect green spaces."
+      ],
+      "tags": [
+        "Biodiversity",
+        "Healthy land",
+        "Habitat care"
+      ]
+    }
+  ]
+}

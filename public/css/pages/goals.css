@@ -1,0 +1,77 @@
+/* The overview uses four statistics, followed by three illustrated goals. */
+.hero--goals::after { background: linear-gradient(180deg, rgb(2 26 38 / 43%), transparent 63%); }
+.hero--goals .hero-content {
+  justify-items: center;
+  text-align: center;
+  padding-top: clamp(8rem, 13vw, 11rem);
+}
+.hero--goals .hero-actions { justify-content: center; }
+.goals-intro { background: var(--neutral); }
+.goals-overview { display: grid; gap: var(--section-gap); }
+.goals-overview-copy { display: grid; gap: clamp(1rem, 3.2vw, 2.5rem); }
+.stat-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: var(--card-gap);
+}
+.stat {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 1rem;
+  min-height: clamp(8rem, 17.1vw, 15rem);
+  padding: 1rem;
+  border-radius: var(--radius);
+  background: var(--pale-green);
+}
+.stat-number { font-size: var(--heading-size); line-height: 1.15; }
+
+.goal-list { display: grid; gap: clamp(3.25rem, 4.7vw, 4.5rem); }
+.goal-detail, .goal-content { display: grid; gap: clamp(1.5rem, 3.75vw, 3rem); }
+.goal-header {
+  display: flex;
+  align-items: start;
+  justify-content: space-between;
+  gap: 1rem;
+}
+.goal-header-copy { display: grid; gap: clamp(0.65rem, 1.25vw, 1rem); }
+.goal-header-copy > p:not(.eyebrow) { max-width: 93ch; }
+.goal-header .icon-button { margin-top: clamp(1.75rem, 4.3vw, 3.75rem); }
+.goal-columns {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--card-gap);
+}
+.goal-column {
+  display: grid;
+  align-content: start;
+  gap: clamp(0.625rem, 1.25vw, 1rem);
+  min-width: 0;
+}
+.goal-column img {
+  width: 100%;
+  aspect-ratio: 576 / 439;
+  object-fit: cover;
+  border-radius: var(--radius);
+}
+.goal-actions { display: grid; gap: 0.75rem; }
+.goal-actions ul:not(.goal-tags) { padding-left: 1.25rem; }
+.goal-tags {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: end;
+  gap: 0.5rem;
+}
+
+@media (max-width: 42rem) {
+  .hero--goals { min-height: clamp(39rem, 186vw, 51rem); }
+  .hero--goals .hero-image img { object-position: 60% center; }
+  .hero--goals .hero-content { padding-top: clamp(7rem, 26vw, 8rem); }
+  .goals-intro { background: var(--cream); }
+  .stat-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .stat:nth-child(2) { order: -1; }
+  .stat { min-height: clamp(9rem, 51.16vw, 13.75rem); }
+  .goal-header h2 { max-width: 13ch; font-size: 1.5rem; }
+  .goal-actions ul:not(.goal-tags) { font-size: 1rem; }
+  .goal-tags { justify-content: start; }
+}

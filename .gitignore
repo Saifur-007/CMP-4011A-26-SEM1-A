@@ -1,0 +1,5 @@
+# Keep dependencies, secrets and private subscriber records out of Git.
+node_modules/
+.env
+.env.*
+storage/subscribers.json

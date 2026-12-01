@@ -1,0 +1,41 @@
+.hero--team .hero-content { gap: 1rem; }
+.hero--team h1 { max-width: 9em; }
+.hero--team .hero-content > p { max-width: 34rem; }
+.team-intro { padding-bottom: 0; }
+.team-intro .statement { max-width: none; }
+.team-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: var(--card-gap);
+  margin-top: var(--section-gap);
+}
+.profile-card {
+  display: grid;
+  align-content: start;
+  gap: 0.25rem;
+  min-width: 0;
+}
+.profile-card img {
+  width: 100%;
+  aspect-ratio: 376 / 440;
+  object-fit: cover;
+  border-radius: var(--radius);
+  margin-bottom: 1rem;
+}
+.profile-card h3 { font-size: 1.25rem; }
+
+@media (max-width: 42rem) {
+  .hero--team { min-height: clamp(39rem, 186vw, 51rem); }
+  .hero--team h1 { max-width: 9.5em; }
+  .team-grid {
+    grid-template-columns: none;
+    grid-auto-flow: column;
+    grid-auto-columns: min(75vw, 23.5rem);
+    margin-inline-end: calc(-1 * var(--gutter));
+    padding-inline-end: var(--gutter);
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    scrollbar-width: thin;
+  }
+  .profile-card { scroll-snap-align: start; }
+}

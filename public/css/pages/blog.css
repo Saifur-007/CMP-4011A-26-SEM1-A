@@ -1,0 +1,41 @@
+/* Featured posts lead into the newsletter and the second group of posts. */
+.blog-featured { padding-top: clamp(1.8rem, 5.625vw, 4.5rem); }
+.blog-featured .section-heading p { max-width: 77ch; }
+.blog-featured .article-grid { margin-top: var(--section-gap); }
+.article-image img { border-radius: 0.5rem; }
+#clean-energy-benefits img { object-position: 35% center; }
+#before-the-storm img { object-position: 77% center; }
+#after-planting img { object-position: 24% center; }
+
+.faq-list {
+  width: 100%;
+  max-width: 48.5rem;
+  margin-inline: auto;
+}
+.faq-item { border-bottom: 1px solid var(--muted); padding-bottom: clamp(1.25rem, 2.5vw, 2rem); }
+.faq-item + .faq-item { padding-top: clamp(1.25rem, 2.5vw, 2rem); }
+.faq-item summary {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+  list-style: none;
+  cursor: pointer;
+  font-size: clamp(1.25rem, 1.5vw + 0.25rem, 1.5rem);
+  line-height: 1.25;
+  letter-spacing: -0.02em;
+}
+.faq-item summary::-webkit-details-marker { display: none; }
+.faq-item summary:hover .icon-button { background: #d5f4b9; }
+.faq-item .faq-minus, .faq-item[open] .faq-plus { display: none; }
+.faq-item[open] .faq-minus { display: block; }
+.faq-answer {
+  display: grid;
+  gap: 0.75rem;
+  margin-top: 1rem;
+}
+
+@media (max-width: 42rem) {
+  .article-grid { grid-template-columns: minmax(0, 1fr); row-gap: 2rem; }
+  .article-image img { aspect-ratio: 382 / 400; }
+}

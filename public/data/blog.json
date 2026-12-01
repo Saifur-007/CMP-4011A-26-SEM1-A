@@ -1,0 +1,114 @@
+{
+  "title": "Sustainability Blog | Nearleaf",
+  "heading": "A closer look at local sustainability.",
+  "intro": "Short reads about energy, climate and nature, with questions and ideas to bring back to your own community.",
+  "moreLabel": "More articles",
+  "faqLabel": "Frequently asked questions",
+  "featured": [
+    {
+      "id": "less-energy",
+      "mobileOrder": 1,
+      "tag": "Clean energy",
+      "title": "Less energy, more comfort.",
+      "text": "Better insulation, efficient lighting and well-managed heating can reduce energy waste. Community buildings offer a practical starting point for asking where improvements could make rooms more comfortable.",
+      "image": {
+        "src": "assets/images/blog-comfort.png",
+        "alt": "A person checking the area beneath a window"
+      }
+    },
+    {
+      "id": "clean-energy-benefits",
+      "mobileOrder": 3,
+      "tag": "Clean energy",
+      "title": "Who benefits from clean energy?",
+      "text": "Who can take part in a local energy project? Who pays, and who benefits? Asking these questions early keeps affordability and access at the heart of the conversation.",
+      "image": {
+        "src": "assets/images/blog-clean-energy.png",
+        "alt": "People discussing plans at a meeting table"
+      }
+    },
+    {
+      "id": "cooler-street",
+      "mobileOrder": 2,
+      "tag": "Climate action",
+      "title": "A little shade, a cooler street.",
+      "text": "Shade changes how a street feels on a hot day. Trees can help communities adapt to heat, but good planting needs the right location and long-term care.",
+      "image": {
+        "src": "assets/images/blog-shade.png",
+        "alt": "A residential street in the shade of mature trees"
+      }
+    }
+  ],
+  "more": [
+    {
+      "id": "before-the-storm",
+      "tag": "Climate action",
+      "title": "Prepare before the next storm.",
+      "text": "Preparing for extreme weather starts with understanding local risks. Clear warnings, accessible information and plans shaped with residents can help communities prepare before conditions change.",
+      "image": {
+        "src": "assets/images/blog-storm.png",
+        "alt": "People preparing a building entrance for severe weather"
+      }
+    },
+    {
+      "id": "connected-habitats",
+      "tag": "Life on land",
+      "title": "Give nature room to connect.",
+      "text": "Parks, hedgerows and woodland can form a wider habitat. Looking at the connections between green spaces helps communities consider where protection and restoration could make a difference.",
+      "image": {
+        "src": "assets/images/blog-habitats.png",
+        "alt": "An aerial view of woodland and hedgerows"
+      }
+    },
+    {
+      "id": "after-planting",
+      "tag": "Life on land",
+      "title": "Planting is only the beginning.",
+      "text": "A greener place needs care beyond planting day. Suitable species, protected habitats and long-term maintenance matter. Who will look after a project once the first volunteers have gone home?",
+      "image": {
+        "src": "assets/images/blog-planting.png",
+        "alt": "A person tending a young tree"
+      }
+    }
+  ],
+  "faqs": [
+    {
+      "id": "what-are-the-goals",
+      "question": "What are the Sustainable Development Goals?",
+      "answer": "The Sustainable Development Goals are 17 goals adopted by UN member states in 2015 as part of the 2030 Agenda. They address connected challenges facing people and the planet.",
+      "link": {
+        "label": "Read the UN 2030 Agenda",
+        "href": "https://sdgs.un.org/2030agenda"
+      },
+      "open": true
+    },
+    {
+      "id": "why-three-goals",
+      "question": "Why focus on these three goals?",
+      "answer": "Energy, climate and nature meet in many local decisions. Focusing on Goals 7, 13 and 15 gives us room to explain those connections clearly. The other goals remain important.",
+      "open": true
+    },
+    {
+      "id": "who-is-nearleaf-for",
+      "question": "Who is this website for?",
+      "answer": "Local policy makers are our main audience. Residents, teachers and students are welcome too. You don't need a background in sustainability to explore the site.",
+      "open": true
+    },
+    {
+      "id": "newsletter-data",
+      "question": "What happens when I sign up?",
+      "answer": "Newsletter sign-up is currently unavailable. The planned newsletter would share new posts and sustainability topics.",
+      "open": true
+    },
+    {
+      "id": "how-to-subscribe",
+      "question": "How can I subscribe?",
+      "answer": "The newsletter form shows where sign-up will be available in a later phase.",
+      "link": {
+        "label": "View the newsletter form",
+        "href": "#newsletter"
+      },
+      "open": false
+    }
+  ]
+}

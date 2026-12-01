@@ -1,0 +1,128 @@
+{
+  "siteName": "Nearleaf",
+  "home": "index.html",
+  "skipLink": "Skip to main content",
+  "navLabel": "Main navigation",
+  "footerNavLabel": "Footer navigation",
+  "menuLabel": "Menu",
+  "explore": {
+    "label": "Explore Goals",
+    "href": "goals.html#our-goals"
+  },
+  "navigation": [
+    {
+      "label": "Home",
+      "href": "index.html"
+    },
+    {
+      "label": "Goals",
+      "href": "goals.html"
+    },
+    {
+      "label": "Blog",
+      "href": "blog.html"
+    },
+    {
+      "label": "Team",
+      "href": "team.html"
+    },
+    {
+      "label": "Contact Us",
+      "href": "contact.html"
+    }
+  ],
+  "icons": {
+    "brandLight": "assets/icons/brand-light.svg",
+    "brandDark": "assets/icons/brand-dark.svg",
+    "menu": "assets/icons/menu.svg",
+    "arrow": "assets/icons/arrow-up.svg",
+    "plus": "assets/icons/plus.svg",
+    "minus": "assets/icons/minus.svg"
+  },
+  "footer": {
+    "description": "Clear ideas about clean energy, climate action and the natural places we share.",
+    "exploreLabel": "Explore",
+    "groups": [
+      {
+        "title": "Our focus",
+        "links": [
+          {
+            "label": "Clean energy",
+            "href": "goals.html#goal-7"
+          },
+          {
+            "label": "Climate action",
+            "href": "goals.html#goal-13"
+          },
+          {
+            "label": "Life on land",
+            "href": "goals.html#goal-15"
+          }
+        ]
+      },
+      {
+        "title": "This project",
+        "links": [
+          {
+            "label": "About the project",
+            "href": "team.html#about-project"
+          },
+          {
+            "label": "Our sources",
+            "href": "goals.html#our-sources"
+          },
+          {
+            "label": "Your data",
+            "href": "blog.html#newsletter-data"
+          }
+        ]
+      }
+    ],
+    "copyright": "© 2026 Nearleaf. All rights reserved.",
+    "legal": [
+      "Privacy Policy",
+      "Terms of Service",
+      "Cookies Settings"
+    ]
+  },
+  "newsletter": {
+    "title": "Subscribe to our newsletter",
+    "description": "Interested in more ideas about local sustainability?",
+    "legend": "Stay up to date",
+    "image": {
+      "src": "assets/images/newsletter-hills.png",
+      "alt": ""
+    },
+    "fields": [
+      {
+        "name": "firstName",
+        "label": "First name",
+        "placeholder": "Enter Your First Name",
+        "autocomplete": "given-name"
+      },
+      {
+        "name": "lastName",
+        "label": "Last name",
+        "placeholder": "Enter Your Last Name",
+        "autocomplete": "family-name"
+      },
+      {
+        "name": "comments",
+        "label": "Comment",
+        "placeholder": "Enter Your Comment",
+        "type": "textarea"
+      },
+      {
+        "name": "email",
+        "label": "Email address",
+        "placeholder": "Enter Your Email",
+        "type": "email",
+        "autocomplete": "email"
+      }
+    ],
+    "button": "Newsletter Sign Up",
+    "mobileButton": "Subscribe",
+    "privacy": "By subscribing you agree to our",
+    "status": "Newsletter sign-up is coming in a later phase."
+  }
+}

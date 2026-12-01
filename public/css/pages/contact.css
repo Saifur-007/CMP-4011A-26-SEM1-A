@@ -1,0 +1,37 @@
+/* Contact details move below the form when the two columns no longer fit. */
+.contact-section { padding-top: clamp(1.8rem, 5.625vw, 4.5rem); }
+.contact-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1.9fr) minmax(0, 1fr);
+  align-items: center;
+  gap: clamp(1.5rem, 3.125vw, 2.5rem);
+}
+.contact-heading { display: grid; gap: 1rem; }
+.contact-heading h1 { font-size: var(--heading-size); }
+.contact-form { margin-top: clamp(2rem, 3.125vw, 2.5rem); }
+.contact-form .form-fields { gap: 1.5rem; }
+.contact-form .button { justify-self: start; margin-top: 0.5rem; }
+.contact-form > p { margin-top: 0.75rem; }
+.contact-methods { display: grid; gap: clamp(1.25rem, 1.9vw, 1.5rem); }
+.contact-methods div {
+  display: grid;
+  grid-template-columns: 3rem minmax(0, 1fr);
+  align-items: start;
+  gap: 0.75rem 1.25rem;
+}
+.contact-methods h2 {
+  align-self: center;
+  font-size: 1.25rem;
+  letter-spacing: 0;
+}
+.contact-methods .icon-button { background: var(--pale-green); }
+.contact-methods address {
+  grid-column: 2;
+  font-style: normal;
+  overflow-wrap: anywhere;
+}
+
+@media (max-width: 42rem) {
+  .contact-layout { grid-template-columns: 1fr; gap: 1.75rem; }
+  .contact-heading h1 { font-size: clamp(2.25rem, 11.2vw, 3rem); }
+}

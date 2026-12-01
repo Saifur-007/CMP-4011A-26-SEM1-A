@@ -1,0 +1,48 @@
+{
+  "title": "Contact Us | Nearleaf",
+  "heading": "Get in touch",
+  "intro": "Ready to assist you with the answers and strategies that drive real results.",
+  "form": {
+    "label": "Contact form",
+    "button": "Send message",
+    "status": "Message sending is unavailable in this prototype.",
+    "fields": [
+      {
+        "name": "fullName",
+        "label": "Full name",
+        "placeholder": "Your full name",
+        "autocomplete": "name"
+      },
+      {
+        "name": "email",
+        "label": "Email address",
+        "placeholder": "Your email address",
+        "type": "email",
+        "autocomplete": "email"
+      },
+      {
+        "name": "message",
+        "label": "Messages",
+        "placeholder": "Your messages",
+        "type": "textarea"
+      }
+    ]
+  },
+  "methods": [
+    {
+      "label": "Email to Us",
+      "value": "stayli@company.com",
+      "icon": "assets/icons/email.svg"
+    },
+    {
+      "label": "Phone number",
+      "value": "+173681638",
+      "icon": "assets/icons/phone.svg"
+    },
+    {
+      "label": "Office",
+      "value": "123 Sample St, Sydney NSW 2000 AU",
+      "icon": "assets/icons/office.svg"
+    }
+  ]
+}

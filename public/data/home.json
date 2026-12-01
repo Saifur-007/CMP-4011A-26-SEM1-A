@@ -1,0 +1,164 @@
+{
+  "title": "Home | Nearleaf",
+  "hero": {
+    "title": "A better future starts close to home.",
+    "text": "Explore how clean energy, climate action and care for nature can shape healthier places to live. Clear information for local decision makers and everyone who calls a community home.",
+    "note": "Global goals. Local possibilities",
+    "image": {
+      "src": "assets/images/home-hero.png",
+      "alt": "An offshore wind farm seen across the water",
+      "mobile": "assets/images/home-hero-mobile.png"
+    }
+  },
+  "intro": {
+    "label": "Why it matters",
+    "lead": "Sustainability is part of everyday life: the energy we use, the places we build and the green spaces we share.",
+    "text": "Nearleaf helps councils, communities and curious minds understand three global goals and consider what they could mean closer to home.",
+    "action": {
+      "label": "Meet the team",
+      "href": "team.html"
+    },
+    "galleryLabel": "Sustainability photo gallery",
+    "images": [
+      {
+        "src": "assets/images/gallery-hills.png",
+        "alt": "Green hills across cultivated fields"
+      },
+      {
+        "src": "assets/images/gallery-wind.png",
+        "alt": "Wind turbines in open farmland",
+        "mobile": "assets/images/gallery-wind-mobile.png"
+      },
+      {
+        "src": "assets/images/gallery-fields.png",
+        "alt": "Fields in an agricultural landscape"
+      }
+    ]
+  },
+  "goals": {
+    "label": "Our three goals",
+    "title": [
+      "Three goals.",
+      "One shared future."
+    ],
+    "items": [
+      {
+        "title": "GOAL 7 | Affordable & Clean Energy",
+        "href": "goals.html#goal-7",
+        "image": {
+          "src": "assets/images/home-goal-energy.png",
+          "alt": ""
+        }
+      },
+      {
+        "title": "GOAL 13 | Climate action",
+        "href": "goals.html#goal-13",
+        "image": {
+          "src": "assets/images/home-goal-climate.png",
+          "alt": ""
+        }
+      },
+      {
+        "title": "GOAL 15 | Life on land",
+        "href": "goals.html#goal-15",
+        "image": {
+          "src": "assets/images/home-goal-land.png",
+          "alt": ""
+        }
+      }
+    ],
+    "text": "These goals connect the energy we depend on, the climate we live in and the natural world around us. Explore the issues and possible local responses."
+  },
+  "priorities": {
+    "title": "Local possibilities",
+    "image": {
+      "src": "assets/images/home-priorities.png",
+      "alt": "A person working by a window"
+    },
+    "items": [
+      {
+        "label": "Use less energy",
+        "href": "goals.html#goal-7"
+      },
+      {
+        "label": "Prepare for a changing climate",
+        "href": "goals.html#goal-13"
+      },
+      {
+        "label": "Make more room for nature",
+        "href": "goals.html#goal-15"
+      },
+      {
+        "label": "Bring local voices into decisions",
+        "href": "team.html#about-project"
+      }
+    ]
+  },
+  "blog": {
+    "label": "From the blog",
+    "title": "Big questions, explained simply",
+    "text": "Short reads connecting sustainability with the places and decisions we know.",
+    "action": {
+      "label": "Visit the blog",
+      "href": "blog.html"
+    },
+    "items": [
+      {
+        "tag": "Clean energy",
+        "title": "Less energy, more comfort",
+        "text": "Better insulation, efficient lighting and well-managed heating can reduce energy waste. Community buildings offer a practical starting point for asking where improvements could make rooms more comfortable.",
+        "href": "blog.html#less-energy",
+        "image": {
+          "src": "assets/images/home-blog-energy.png",
+          "alt": "Electricity pylons in a field",
+          "mobile": "assets/images/home-blog-energy-mobile.png"
+        }
+      },
+      {
+        "tag": "Life on land",
+        "title": "Give nature room to connect.",
+        "text": "Parks, hedgerows and woodland can form a wider habitat. Looking at the connections between green spaces helps communities consider where protection and restoration could make a difference.",
+        "href": "blog.html#connected-habitats",
+        "image": {
+          "src": "assets/images/home-blog-land.png",
+          "alt": "Farm machinery at work in a field",
+          "mobile": "assets/images/home-blog-land-mobile.png"
+        }
+      }
+    ]
+  },
+  "guide": {
+    "title": "Start with a question. Find a way forward.",
+    "text": "You don't need to know every answer. Start with what matters where you live.",
+    "action": {
+      "label": "Start exploring",
+      "href": "goals.html"
+    },
+    "steps": [
+      {
+        "number": "01",
+        "title": "Explore a goal",
+        "text": "Get to know the issue and what the global goal aims to change.",
+        "icon": "assets/icons/guide-energy.svg"
+      },
+      {
+        "number": "02",
+        "title": "Look close to home",
+        "text": "Think about the homes, public spaces and services in your community.",
+        "icon": "assets/icons/guide-leaf.svg"
+      },
+      {
+        "number": "03",
+        "title": "Consider the options",
+        "text": "Explore possible actions and who could benefit, contribute or need support.",
+        "icon": "assets/icons/guide-options.svg"
+      },
+      {
+        "number": "04",
+        "title": "Keep the conversation going",
+        "text": "Share questions, compare ideas and make room for different local experiences.",
+        "icon": "assets/icons/guide-people.svg"
+      }
+    ]
+  }
+}
