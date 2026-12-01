@@ -1,0 +1,190 @@
+{
+  "brand": "Nearleaf",
+  "navigation": [
+    { "label": "Home", "href": "#home" },
+    { "label": "Goals", "href": "#goals" },
+    { "label": "Blog", "href": "#blog" },
+    { "label": "Team", "href": "#team" },
+    { "label": "Contact Us", "href": "#contact" }
+  ],
+  "action": {
+    "label": "Explore Goals",
+    "href": "#goals"
+  },
+  "hero": {
+    "image": "/assets/nearleaf-hero-desktop 1.png",
+    "heading": "A better future starts close to home.",
+    "description": "Explore how clean energy, climate action and care for nature can shape healthier places to live. Clear information for local decision makers and everyone who calls a community home.",
+    "tagline": "Global goals. Local possibilities"
+  },
+  "introduction": {
+    "label": "Why it matters",
+    "lead": "Sustainability is part of everyday life: the energy we use, the places we build and the green spaces we share.",
+    "text": "Nearleaf helps councils, communities and curious minds understand three global goals and consider what they could mean closer to home.",
+    "buttonLabel": "Meet the team",
+    "buttonHref": "#team",
+    "images": [
+      {
+        "src": "/assets/intro-flowers-landscape 1.png",
+        "alt": "A field of flowers and green spaces"
+      },
+      {
+        "src": "/assets/intro-wind-farm-landscape 1.png",
+        "alt": "Wind turbines across a rural landscape"
+      },
+      {
+        "src": "/assets/intro-golden-hills-landscape 1.png",
+        "alt": "Golden hills beneath an open sky"
+      }
+    ]
+  },
+  "goals": {
+    "label": "Our three goals",
+    "heading": ["Three goals.", "One shared future."],
+    "cards": [
+      {
+        "id": "goal-7",
+        "title": "Goal 7: Affordable and Clean Energy",
+        "label": "GOAL 7 | Affordable & Clean Energy",
+        "image": "/assets/goal-wind-turbine-landscape 1.png",
+        "alt": "A wind turbine above a green landscape",
+        "url": "https://sdgs.un.org/goals/7"
+      },
+      {
+        "id": "goal-13",
+        "title": "Goal 13: Climate Action",
+        "label": "GOAL 13 | Climate action",
+        "image": "/assets/goal-tractor-landscape 1.png",
+        "alt": "A tractor working in a field",
+        "url": "https://sdgs.un.org/goals/13"
+      },
+      {
+        "id": "goal-15",
+        "title": "Goal 15: Life on Land",
+        "label": "GOAL 15 | Life on land",
+        "image": "/assets/goal-power-station-landscape 1.png",
+        "alt": "An industrial power station beside water",
+        "url": "https://sdgs.un.org/goals/15"
+      }
+    ],
+    "description": "These goals connect the energy we depend on, the climate we live in and the natural world around us. Explore the issues and possible local responses.",
+    "buttonLabel": "Explore Goals",
+    "buttonHref": "#goals"
+  },
+  "priorities": {
+    "image": "/assets/local-priority-use-less-energy 1.png",
+    "imageAlt": "A person adjusting a window to use less energy",
+    "label": "Local possibilities",
+    "items": [
+      { "text": "Use less energy", "href": "#goal-7" },
+      { "text": "Prepare for a changing climate", "href": "#goal-13" },
+      { "text": "Make more room for nature", "href": "#goal-15" },
+      { "text": "Bring local voices into decisions", "href": "#goals" }
+    ]
+  },
+  "blog": {
+    "label": "From the blog",
+    "heading": "Big questions, explained simply",
+    "description": "Short reads connecting sustainability with the places and decisions we know.",
+    "buttonLabel": "Visit the blog",
+    "buttonHref": "#blog",
+    "articles": [
+      {
+        "category": "Clean energy",
+        "image": "/assets/blog-electricity-pylons-landscape 1.png",
+        "alt": "Electricity pylons crossing an open landscape",
+        "title": "Less energy, more comfort",
+        "description": "Better insulation, efficient lighting and well-managed heating can reduce energy waste. Community buildings offer a practical starting point for asking where improvements could make rooms more comfortable."
+      },
+      {
+        "category": "Life on land",
+        "image": "/assets/blog-combine-harvester-landscape 1.png",
+        "alt": "A combine harvester working in a field of wheat",
+        "title": "Give nature room to connect.",
+        "description": "Parks, hedgerows and woodland can form a wider habitat. Looking at the connections between green spaces helps communities consider where protection and restoration could make a difference."
+      }
+    ]
+  },
+  "guide": {
+    "heading": ["Start with a question. Find", "a way forward."],
+    "description": "You don't need to know every answer. Start with what matters where you live.",
+    "buttonLabel": "Start exploring",
+    "buttonHref": "#goals",
+    "steps": [
+      {
+        "number": "01",
+        "icon": "leaf",
+        "title": "Explore a goal",
+        "description": "Get to know the issue and what the global goal aims to change."
+      },
+      {
+        "number": "02",
+        "icon": "sprout",
+        "title": "Look close to home",
+        "description": "Think about the homes, public spaces and services in your community."
+      },
+      {
+        "number": "03",
+        "icon": "thumb",
+        "title": "Consider the options",
+        "description": "Explore possible actions and who could benefit, contribute or need support."
+      },
+      {
+        "number": "04",
+        "icon": "people",
+        "title": "Keep the conversation going",
+        "description": "Share questions, compare ideas and make room for different local experiences."
+      }
+    ]
+  },
+  "newsletter": {
+    "image": "/assets/newsletter-wind-hills-landscape 1.png",
+    "heading": "Subscribe our newsletter",
+    "description": "Interested in more ideas about local sustainability?",
+    "formLabel": "Stay up to date",
+    "firstNamePlaceholder": "Enter Your First Name",
+    "lastNamePlaceholder": "Enter Your Last Name",
+    "commentPlaceholder": "Enter Your Comment",
+    "emailPlaceholder": "Enter Your Email",
+    "privacyText": "By subscribing you agree to our",
+    "privacyLabel": "Privacy Policy",
+    "buttonLabel": "Newsletter Sign Up"
+  },
+  "footer": {
+    "description": "Clear ideas about clean energy, climate action and the natural places we share.",
+    "copyright": "© 2026 Nearleaf. All rights reserved.",
+    "columns": [
+      {
+        "heading": "Explore",
+        "links": [
+          { "label": "Home", "href": "#home" },
+          { "label": "Goals", "href": "#goals" },
+          { "label": "Blog", "href": "#blog" },
+          { "label": "Team", "href": "#team" },
+          { "label": "Contact Us", "href": "#contact" }
+        ]
+      },
+      {
+        "heading": "Our focus",
+        "links": [
+          { "label": "Clean energy", "href": "#goal-7" },
+          { "label": "Climate action", "href": "#goal-13" },
+          { "label": "Life on land", "href": "#goal-15" }
+        ]
+      },
+      {
+        "heading": "This project",
+        "links": [
+          { "label": "About the project", "href": "#why-it-matters" },
+          { "label": "Our sources", "href": "#blog" },
+          { "label": "Your data", "href": "#newsletter" }
+        ]
+      }
+    ],
+    "legalLinks": [
+      { "label": "Privacy Policy", "href": "#privacy" },
+      { "label": "Terms of Service", "href": "#terms" },
+      { "label": "Cookies Settings", "href": "#cookies" }
+    ]
+  }
+}
