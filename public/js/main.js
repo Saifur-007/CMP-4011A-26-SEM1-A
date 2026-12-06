@@ -1,4 +1,5 @@
 import { element, formFields, icon, link, loadContent, picture } from "./content.js";
+import { enableNewsletterForm } from "./subscribe.js";
 
 const page = document.body.dataset.page;
 
@@ -20,6 +21,7 @@ function linkList(links, className, currentPage) {
   return list;
 }
 
+// Navigation bar and mobile menu
 function renderNavigation(site) {
   const header = document.querySelector("#site-header");
   const nav = element("nav", "navbar");
@@ -63,6 +65,7 @@ function renderNavigation(site) {
   mobile.addEventListener("change", () => setMenu(false));
 }
 
+// Footer
 function renderFooter(site) {
   const footer = document.querySelector("#site-footer");
   const content = site.footer;
@@ -93,6 +96,7 @@ function renderFooter(site) {
   footer.hidden = false;
 }
 
+// Newsletter form
 function renderNewsletter(site) {
   const section = document.querySelector("#newsletter");
   if (!section) return;
@@ -103,13 +107,16 @@ function renderNewsletter(site) {
   const copy = element("div", "newsletter-copy");
   const heading = element("h2", "", content.title);
   heading.id = "newsletter-title";
-  copy.append(heading, element("p", "small", content.description));
+  const description = element("p", "small", content.description);
+  copy.append(heading, description);
 
   const form = element("form");
   const fields = formFields(content.fields, { ...content, hideLabels: true });
   const privacy = element("p", "newsletter-note", `${content.privacy} ${site.footer.legal[0]}.`);
-  const status = element("p", "newsletter-note", content.status);
+  const status = element("p", "newsletter-note");
   status.id = "newsletter-status";
+  status.setAttribute("role", "status");
+  status.setAttribute("aria-live", "polite");
   form.setAttribute("aria-labelledby", heading.id);
   form.setAttribute("aria-describedby", status.id);
   form.append(fields, privacy, status);
@@ -118,8 +125,16 @@ function renderNewsletter(site) {
   container.append(panel);
   section.setAttribute("aria-labelledby", heading.id);
   section.append(picture(content.image, "newsletter-image"), container);
+  enableNewsletterForm(form, () => {
+    form.hidden = true;
+    heading.textContent = content.thankYouTitle;
+    description.textContent = content.thankYouMessage;
+    heading.tabIndex = -1;
+    heading.focus();
+  });
 }
 
+// Load page data and show content
 async function start() {
   const messages = [];
   const siteRequest = loadContent("global");

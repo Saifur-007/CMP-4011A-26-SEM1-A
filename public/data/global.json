@@ -123,6 +123,7 @@
     "button": "Newsletter Sign Up",
     "mobileButton": "Subscribe",
     "privacy": "By subscribing you agree to our",
-    "status": "Newsletter sign-up is coming in a later phase."
+    "thankYouTitle": "Thank you",
+    "thankYouMessage": "You're subscribed to our newsletter. You'll hear from us soon."
   }
 }

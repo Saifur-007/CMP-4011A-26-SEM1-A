@@ -1,5 +1,6 @@
 import { articleGrid, element, icon, image, link, picture, sectionHeading, statement } from "../content.js";
 
+// Show opening section and background image
 function renderHero(content) {
   const section = document.querySelector("#home-hero");
   const container = element("div", "container home-hero-content");
@@ -9,27 +10,76 @@ function renderHero(content) {
   section.append(picture(content.image, "hero-image", true), container);
 }
 
+// Creates introduction and interactive image gallery
 function renderIntro(content) {
   const section = document.querySelector("#home-intro");
   const copy = element("div", "container home-intro-copy");
   copy.append(element("h2", "eyebrow", content.label), statement(content), link(content.action, "button"));
 
-  const gallery = element("ul", "list-plain intro-gallery");
-  gallery.tabIndex = 0;
+  const gallery = element("div", "gallery");
+  gallery.setAttribute("role", "region");
+  gallery.setAttribute("aria-roledescription", "carousel");
   gallery.setAttribute("aria-label", content.galleryLabel);
+  const galleryWindow = element("div", "gallery-window");
+  const track = element("ul", "list-plain gallery-track");
   for (const source of content.images) {
-    const item = element("li");
+    const item = element("li", "gallery-slide");
     item.append(picture(source));
-    gallery.append(item);
+    track.append(item);
   }
+
+  const first = track.firstElementChild.cloneNode(true);
+  const last = track.lastElementChild.cloneNode(true);
+  for (const item of [first, last]) {
+    item.setAttribute("aria-hidden", "true");
+    item.querySelector("img").alt = "";
+  }
+  track.prepend(last);
+  track.append(first);
+  galleryWindow.append(track);
+
+  const previous = element("button", "gallery-arrow gallery-previous", "\u2190");
+  previous.type = "button";
+  previous.setAttribute("aria-label", "Previous image");
+  const next = element("button", "gallery-arrow gallery-next", "\u2192");
+  next.type = "button";
+  next.setAttribute("aria-label", "Next image");
+  gallery.append(galleryWindow, previous, next);
   section.append(copy, gallery);
 
-  // Start with the middle photograph and leave both side images scrollable.
-  requestAnimationFrame(() => {
-    gallery.scrollLeft = (gallery.scrollWidth - gallery.clientWidth) / 2;
+  let activeImage = 1;
+  let moving = false;
+  const moveGallery = (animate = false) => {
+    const slide = track.firstElementChild;
+    const gap = Number.parseFloat(getComputedStyle(track).columnGap) || 0;
+    const offset = activeImage * (slide.getBoundingClientRect().width + gap);
+    const center = (galleryWindow.clientWidth - slide.getBoundingClientRect().width) / 2;
+    track.style.transition = animate ? "transform 600ms ease" : "none";
+    track.style.transform = `translateX(${center - offset}px)`;
+  };
+  const changeImage = direction => {
+    if (moving) return;
+    activeImage += direction;
+    moving = true;
+    moveGallery(true);
+  };
+
+  previous.addEventListener("click", () => changeImage(-1));
+  next.addEventListener("click", () => changeImage(1));
+  track.addEventListener("transitionend", () => {
+    if (activeImage === 0) activeImage = content.images.length;
+    else if (activeImage === content.images.length + 1) activeImage = 1;
+    moveGallery();
+    moving = false;
   });
+  window.addEventListener("resize", () => {
+    moveGallery();
+    moving = false;
+  });
+  requestAnimationFrame(() => moveGallery());
 }
 
+// Show the three sustainability goals
 function renderGoals(content, site) {
   const section = document.querySelector("#home-goals");
   const container = element("div", "container");
@@ -51,7 +101,7 @@ function renderGoals(content, site) {
     grid.append(card);
   }
 
-  // Bring the whole card into view when keyboard focus reaches a partially visible card.
+  // Bring the whole card into view when keyboard focus reaches a partially visible card
   grid.addEventListener("focusin", event => {
     if (event.target.matches(":focus-visible") && grid.scrollWidth > grid.clientWidth) {
       event.target.scrollIntoView({ block: "nearest", inline: "start" });
@@ -65,11 +115,12 @@ function renderGoals(content, site) {
   section.append(container);
 }
 
+// Present local priorities as links
 function renderPriorities(content, site) {
   const section = document.querySelector("#home-priorities");
   const container = element("div", "container priority-layout");
   const column = element("div", "priority-image");
-  column.append(element("h2", "eyebrow", content.title), picture(content.image));
+  column.append(picture(content.image), element("h2", "eyebrow", content.title));
 
   const list = element("ul", "list-plain priority-list");
   for (const priority of content.items) {
@@ -108,6 +159,7 @@ function renderGuide(content) {
   section.append(container);
 }
 
+// Show all home-page sections.
 export function render(content, site) {
   renderHero(content.hero);
   renderIntro(content.intro);

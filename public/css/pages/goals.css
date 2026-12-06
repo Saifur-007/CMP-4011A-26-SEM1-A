@@ -26,6 +26,7 @@
 }
 .stat-number { font-size: var(--heading-size); line-height: 1.15; }
 
+/* Layout for goal details. */
 .goal-list { display: grid; gap: clamp(3.25rem, 4.7vw, 4.5rem); }
 .goal-detail, .goal-content { display: grid; gap: clamp(1.5rem, 3.75vw, 3rem); }
 .goal-header {
@@ -63,6 +64,7 @@
   gap: 0.5rem;
 }
 
+/* Adjust goal content on narrow screens. */
 @media (max-width: 42rem) {
   .hero--goals { min-height: clamp(39rem, 186vw, 51rem); }
   .hero--goals .hero-image img { object-position: 60% center; }

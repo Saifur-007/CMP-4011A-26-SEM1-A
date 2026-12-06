@@ -1,4 +1,4 @@
-/* Contact details move below the form when the two columns no longer fit. */
+/* Contact form layout. */
 .contact-section { padding-top: clamp(1.8rem, 5.625vw, 4.5rem); }
 .contact-layout {
   display: grid;
@@ -31,6 +31,7 @@
   overflow-wrap: anywhere;
 }
 
+/* Stack the contact details below the form on small screens. */
 @media (max-width: 42rem) {
   .contact-layout { grid-template-columns: 1fr; gap: 1.75rem; }
   .contact-heading h1 { font-size: clamp(2.25rem, 11.2vw, 3rem); }

@@ -1,5 +1,6 @@
 import { element, formFields, icon } from "../content.js";
 
+// Contact form and contact information.
 export function render(content) {
   const section = document.querySelector("#contact");
   const layout = element("div", "contact-layout");

@@ -1,3 +1,4 @@
+/* Team introduction and profile cards. */
 .hero--team .hero-content { gap: 1rem; }
 .hero--team h1 { max-width: 9em; }
 .hero--team .hero-content > p { max-width: 34rem; }
@@ -24,6 +25,7 @@
 }
 .profile-card h3 { font-size: 1.25rem; }
 
+/* Change profile grid into a scrollable row on mobile. */
 @media (max-width: 42rem) {
   .hero--team { min-height: clamp(39rem, 186vw, 51rem); }
   .hero--team h1 { max-width: 9.5em; }

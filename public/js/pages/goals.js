@@ -1,5 +1,6 @@
 import { arrowLink, element, link, picture, statement } from "../content.js";
 
+// SHow the page introduction.
 function renderHero(content) {
   const section = document.querySelector("#goals-hero");
   const container = element("div", "container hero-content");
@@ -9,6 +10,7 @@ function renderHero(content) {
   section.append(picture(content.image, "hero-image", true), container);
 }
 
+// Summarize goals with statistics
 function renderOverview(content) {
   const section = document.querySelector("#goals-intro");
   const container = element("div", "container goals-overview");

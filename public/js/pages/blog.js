@@ -43,6 +43,7 @@ function renderFaq(item, icons) {
   return details;
 }
 
+// Creates article lists and FAQ section.
 export function render(content, site) {
   renderFeatured(content);
   const more = document.querySelector("#blog-more");

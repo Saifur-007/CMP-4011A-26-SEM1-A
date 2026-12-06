@@ -1,5 +1,6 @@
 import { element, link, picture, sectionHeading, statement } from "../content.js";
 
+// Project introduction and team profiles.
 export function render(content) {
   const hero = document.querySelector("#team-hero");
   const heroCopy = element("div", "container hero-content");

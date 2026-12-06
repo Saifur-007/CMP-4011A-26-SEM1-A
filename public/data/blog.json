@@ -97,13 +97,13 @@
     {
       "id": "newsletter-data",
       "question": "What happens when I sign up?",
-      "answer": "Newsletter sign-up is currently unavailable. The planned newsletter would share new posts and sustainability topics.",
+      "answer": "Sign-ups are saved locally in JSON. The form confirms whether your details were received.",
       "open": true
     },
     {
       "id": "how-to-subscribe",
       "question": "How can I subscribe?",
-      "answer": "The newsletter form shows where sign-up will be available in a later phase.",
+      "answer": "Use the newsletter form on this page to submit your details. The form shows confirmation or any errors.",
       "link": {
         "label": "View the newsletter form",
         "href": "#newsletter"

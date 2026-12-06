@@ -36,21 +36,24 @@
 
 /* Navigation stays in the same place across all five pages. */
 .site-header {
-  padding: 0.75rem;
-  position: relative;
-  z-index: 2;
+  position: fixed;
+  z-index: 10;
+  inset: 10px 10px auto;
+  padding: 0;
+  color: var(--teal);
 }
 .site-header:empty { display: none; }
 .site-header--over-hero {
-  position: absolute;
-  inset: 0 0 auto;
+  position: fixed;
+  inset: 10px 10px auto;
   color: var(--white);
 }
 .has-content-error .site-header--over-hero {
-  position: relative;
-  inset: auto;
+  position: fixed;
+  inset: 10px 10px auto;
   background: var(--teal);
 }
+.site-header:not(.site-header--over-hero) + main { padding-top: 4.25rem; }
 
 .navbar {
   position: relative;
@@ -59,38 +62,53 @@
   justify-content: space-between;
   gap: 0.75rem;
   width: 100%;
-  max-width: var(--max-width);
-  margin-inline: auto;
-  padding: 0.5rem 0.5rem 0.5rem 1.25rem;
-  border-radius: 0.5rem;
+  max-width: none;
+  min-height: 55px;
+  margin: 0;
+  padding: 0.375rem 0.5rem 0.375rem 1rem;
+  border-radius: 0.75rem;
+  background: transparent;
+  isolation: isolate;
+}
+.navbar::before {
+  position: absolute;
+  z-index: -1;
+  inset: 0;
+  border: 1px solid rgb(12 66 66 / 15%);
+  border-radius: inherit;
   background: rgb(12 66 66 / 12%);
+  backdrop-filter: blur(1rem);
+  content: "";
 }
 
-.site-header--over-hero .navbar {
-  backdrop-filter: blur(10px);
+.site-header--over-hero .navbar::before {
+  border-color: rgb(255 255 255 / 15%);
   background: rgb(12 46 55 / 34%);
 }
 
 .brand {
   display: inline-flex;
   align-items: center;
-  gap: 0.25rem;
+  gap: 0.3125rem;
   width: fit-content;
-  font-size: 1.25rem;
+  font-size: 1rem;
   line-height: 1.2;
   letter-spacing: -0.03em;
   text-decoration: none;
 }
 
-.nav-panel { display: contents; }
-.nav-links { display: flex; gap: clamp(0rem, 0.8vw, 0.625rem); }
+.brand img { width: 1.45rem; height: 1.45rem; }
+.nav-panel { display: flex; align-items: center; gap: 0; }
+.nav-links { display: flex; gap: clamp(0.5rem, 3vw, 3rem); }
 .nav-links a {
   display: block;
-  padding: 0.75rem clamp(0.5rem, 1.8vw, 1.5rem);
+  padding: 0.75rem 0;
+  font-size: 0.875rem;
   text-decoration: none;
 }
 .nav-links a:hover, .nav-links [aria-current="page"] { text-decoration: underline; }
 .menu-toggle { display: none; }
+.nav-panel .button { margin-left: clamp(1rem, 9vw, 9.375rem); }
 
 /* Hero images sit behind the content without setting its height. */
 .hero {
@@ -165,7 +183,7 @@
 }
 .article-image .tag { border-radius: 2rem; background: var(--green); }
 
-/* Form fields are displayed for the prototype and are disabled until submission exists. */
+/* Shared styles for forms. */
 .form-fields {
   display: grid;
   border: 0;
@@ -295,11 +313,12 @@
   text-align: center;
 }
 
+/* Adjusted shared components for smaller screens. */
 @media (max-width: 58rem) {
   .newsletter-panel { grid-template-columns: 1fr; }
 }
 
-@media (max-width: 52rem) {
+@media (max-width: 50rem) {
   .menu-toggle {
     display: inline-flex;
     width: 2.5rem;
@@ -310,16 +329,20 @@
     position: absolute;
     inset: calc(100% + 0.5rem) 0 auto;
     padding: 0.75rem;
-    border-radius: 0.5rem;
-    background: var(--cream);
+    border-radius: 0.75rem;
+    background: rgb(12 66 66 / 12%);
     color: var(--teal);
-    box-shadow: 0 0.5rem 1.5rem rgb(12 66 66 / 20%);
+    backdrop-filter: blur(1rem);
   }
   .nav-panel.is-open { display: block; }
   .nav-links { flex-direction: column; gap: 0; }
-  .nav-links a { padding: 0.65rem 0.75rem; }
-  .nav-panel .button { margin-top: 0.5rem; }
-  .site-header--over-hero .navbar { background: rgb(12 46 55 / 42%); }
+  .nav-links a { padding: 0.75rem; }
+  .nav-panel .button { width: 100%; margin: 0.5rem 0 0; }
+  .site-header--over-hero .nav-panel {
+    background: rgb(12 46 55 / 42%);
+    color: var(--white);
+  }
+  .site-header--over-hero .navbar::before { background: rgb(12 46 55 / 42%); }
 }
 
 @media (max-width: 42rem) {

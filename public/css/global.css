@@ -30,6 +30,7 @@
   --statement-size: clamp(1.25rem, 1.1rem + 1.45vw, 2.25rem);
 }
 
+/* Base styles for all elements. */
 *, *::before, *::after { box-sizing: border-box; }
 [hidden] { display: none !important; }
 
@@ -81,6 +82,7 @@ main > section:empty { display: none; }
 .small { font-size: 0.875rem; line-height: 1.45; }
 .list-plain { list-style: none; padding: 0; }
 
+/* Accessibility helpers and section headings. */
 .sr-only {
   position: absolute;
   width: 1px;
